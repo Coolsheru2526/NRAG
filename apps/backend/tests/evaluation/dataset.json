@@ -1,0 +1,16 @@
+{
+  "version": "poc-v1",
+  "cases": [
+    {"id": "ingest-text", "kind": "modality", "expected": "published"},
+    {"id": "ingest-image", "kind": "modality", "expected": "published"},
+    {"id": "dense-paraphrase", "kind": "retrieval", "expected_chunk": "chunk-1"},
+    {"id": "sparse-exact", "kind": "retrieval", "expected_chunk": "chunk-2"},
+    {"id": "hyde-mismatch", "kind": "retrieval", "expected_chunk": "chunk-3"},
+    {"id": "graph-multihop", "kind": "graph", "expected_chunk": "chunk-4"},
+    {"id": "owner-isolation", "kind": "security", "expected": "denied"},
+    {"id": "citation-invalid", "kind": "agent", "expected": "insufficient_evidence"},
+    {"id": "retry-exhaustion", "kind": "agent", "expected_retry_count": 2},
+    {"id": "memory-separation", "kind": "memory", "expected": "non_evidence"},
+    {"id": "deletion-complete", "kind": "lifecycle", "expected": "deleted"}
+  ]
+}
